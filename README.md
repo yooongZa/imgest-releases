@@ -6,9 +6,11 @@ SD 카드를 연결하면 IMgest가 사진과 영상을 백업하고 복사본�
 
 [한국어](https://actioncam.dev/ko/) · [English](https://actioncam.dev/) · [日本語](https://actioncam.dev/ja/) · [简体中文](https://actioncam.dev/zh/)
 
-## IMgest 3.2.4 for macOS
+## IMgest 3.2.4 for macOS and Windows
 
 [Download the signed and notarized DMG](https://github.com/yooongZa/imgest-releases/releases/download/v3.2.4-macos/IMgest-universal2.dmg) · [Release notes in four languages](https://github.com/yooongZa/imgest-releases/releases/tag/v3.2.4-macos) · [SHA-256 checksums](https://github.com/yooongZa/imgest-releases/releases/download/v3.2.4-macos/SHA256SUMS.txt)
+
+[Windows 11 x64 · IMgest 3.2.4.0 on Microsoft Store](https://apps.microsoft.com/detail/9NTCD7W0TN4W)
 
 - When you reinsert a card, IMgest checks file sizes and samples the beginning, middle and end if the source and copy match a previous full verification record. It compares the full contents of other duplicate candidates. The backup report distinguishes the two checks.
 - Sampling can miss changes outside the checked sections. Originals skipped as duplicates stay on the card. If you enable source deletion, IMgest compares the full SHA-256 of each newly backed-up original and all its copies immediately before deletion.
@@ -19,7 +21,7 @@ SD 카드를 연결하면 IMgest가 사진과 영상을 백업하고 복사본�
 
 Backup and verification are free. Free includes 20 AI file analyses per month. A one-time $9.99 Starter purchase adds 20 per month for 12 months, bringing the monthly total to 40. Starter does not renew automatically. [Plans and usage](https://actioncam.dev/pricing)
 
-## macOS 3.2.4 주요 변경 사항
+## IMgest 3.2.4 주요 변경 사항
 
 - 카드를 다시 가져올 때 이전 전체 검증 기록이 원본과 사본 정보에 맞으면 파일 크기와 앞·가운데·끝을 비교합니다. 기록이 없는 중복 후보는 전체를 대조합니다. 저장 내역에서 두 결과를 구분해 볼 수 있습니다.
 - 부분 검사로는 확인하지 않은 구간의 변경을 놓칠 수 있습니다. 중복으로 건너뛴 원본은 카드에 남습니다. 원본 삭제를 선택하면 새로 복사한 파일은 삭제 직전에 원본과 모든 사본의 SHA-256을 다시 대조합니다.
@@ -36,4 +38,4 @@ On macOS 12 or later, open the DMG and drag IMgest to Applications. If IMgest is
 
 macOS 12 이상에서 DMG를 열고 IMgest를 응용 프로그램 폴더로 옮기세요. 이미 설치했다면 앱에서 ‘환경 설정 → 업데이트 → 지금 확인’을 누른 다음 ‘업데이트 설치’를 선택하세요. 등록 정보, 설정과 백업 기록이 유지됩니다.
 
-This repository hosts macOS installers and [Sparkle updates](https://updates.actioncam.dev/appcast.xml). The app source is private. Windows users can install IMgest from the [Microsoft Store](https://apps.microsoft.com/detail/9NTCD7W0TN4W).
+This repository hosts macOS installers and [Sparkle updates](https://updates.actioncam.dev/appcast.xml). The app source is private.

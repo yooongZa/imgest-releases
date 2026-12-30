@@ -6,27 +6,25 @@ SD 카드를 연결하면 IMgest가 사진과 영상을 백업하고 복사본�
 
 [한국어](https://actioncam.dev/ko/) · [English](https://actioncam.dev/) · [日本語](https://actioncam.dev/ja/) · [简体中文](https://actioncam.dev/zh/)
 
-## IMgest 3.2.5 for macOS and Windows
+## IMgest 3.2.6 for macOS
 
-[Download the signed and notarized DMG](https://github.com/yooongZa/imgest-releases/releases/download/v3.2.5-macos/IMgest-universal2.dmg) · [Release notes in four languages](https://github.com/yooongZa/imgest-releases/releases/tag/v3.2.5-macos) · [SHA-256 checksums](https://github.com/yooongZa/imgest-releases/releases/download/v3.2.5-macos/SHA256SUMS.txt)
+[Download the signed and notarized DMG](https://github.com/yooongZa/imgest-releases/releases/download/v3.2.6-macos/IMgest-universal2.dmg) · [Release notes in four languages](https://github.com/yooongZa/imgest-releases/releases/tag/v3.2.6-macos) · [SHA-256 checksums](https://github.com/yooongZa/imgest-releases/releases/download/v3.2.6-macos/SHA256SUMS.txt)
 
 [Windows 11 x64 · IMgest 3.2.5.0 on Microsoft Store](https://apps.microsoft.com/detail/9NTCD7W0TN4W)
 
-- Merge folders the same way in backup results and the library. Choose Merge folders, then select checkboxes or thumbnails in the list grouped by capture date. In backup results, select consecutive folders from the same job.
-- Backup actions stay visible as you scroll. During a merge, you can see which files are being verified or moved and when IMgest is saving the job history.
-- When closing the library editor, you can save or discard changes. Your edits stay in place if saving fails.
-- New iPhone video imports prefer capture dates that include a time zone. The sidebar shows your remaining AI allowance alongside the total when available.
+- When photos or videos include GPS data, AI can use the location and scene together to separate events from the same day. Place names in folders and filename tags help you find shots by location.
+- **Use GPS metadata for AI analysis** is selected during first-time setup. Clear it before choosing Done or turn it off later in AI settings. Updates keep your previous choice.
+- With AI and GPS enabled, the OpenCage API converts selected coordinates to addresses when needed. OpenAI analyzes the coordinates and any available addresses. IMgest servers do not store the original coordinates or returned addresses separately. Your device can reuse addresses for up to a year. Place names can appear in saved results. [Privacy policy](https://actioncam.dev/privacy)
 
 [Duplicate checks](https://actioncam.dev/guides/skip-duplicates) · [AI organization](https://actioncam.dev/guides/ai-photo-video-organizer)
 
 Backup and verification are free. Free includes 20 AI file analyses per month. A one-time $9.99 Starter purchase adds 20 per month for 12 months, bringing the monthly total to 40. Starter does not renew automatically. [Plans and usage](https://actioncam.dev/pricing)
 
-## IMgest 3.2.5 주요 변경 사항
+## IMgest 3.2.6 주요 변경 사항
 
-- 백업 결과와 라이브러리에서 같은 방식으로 폴더를 합칠 수 있습니다. 촬영일별로 묶인 목록에서 ‘폴더 합치기’를 누르고 체크박스나 대표 사진으로 폴더를 선택하세요. 백업 결과에서는 같은 작업에 속한 연속된 폴더를 선택할 수 있습니다.
-- 백업 결과를 아래로 내려도 상단 메뉴가 보입니다. 폴더를 합치는 동안에는 파일 검증, 이동, 작업 기록 저장 단계를 구분해서 보여 줍니다.
-- 라이브러리에서 편집 창을 닫을 때 변경 내용을 저장하거나 버릴 수 있습니다. 저장에 실패하면 입력한 내용을 유지합니다.
-- 새로 가져오는 iPhone 영상은 시간대가 포함된 촬영일을 우선합니다. 사이드바에는 남은 AI 분석량과 총 제공량을 함께 표시합니다.
+- 촬영 장소가 기록된 사진과 영상은 AI가 장면과 장소를 함께 분석합니다. 같은 날 찍은 일정도 구분하고, 폴더명이나 파일명 태그에 지명을 넣어 나중에 장소로 찾을 수 있습니다.
+- 처음 설정할 때 **메타데이터 GPS 정보를 분석에 활용하기**가 선택되어 있습니다. ‘완료’를 누르기 전에 해제하거나 나중에 ‘AI 정리 설정’에서 끌 수 있습니다. 업데이트해도 기존 선택은 유지됩니다.
+- AI와 GPS 활용을 모두 켜면 필요한 경우 OpenCage API로 일부 좌표를 주소로 변환합니다. OpenAI는 좌표와 확인된 주소를 분석에 사용합니다. IMgest 서버는 원본 좌표와 조회한 주소를 별도로 저장하지 않습니다. 기기에서는 주소를 최대 1년간 재사용하며, 지명은 분석 결과에 남을 수 있습니다. [개인정보 처리방침](https://actioncam.dev/ko/privacy)
 
 [중복 파일 확인](https://actioncam.dev/ko/guides/skip-duplicates) · [AI로 사진과 영상 정리](https://actioncam.dev/ko/guides/ai-photo-video-organizer)
 

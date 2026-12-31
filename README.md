@@ -6,11 +6,11 @@ SD 카드를 연결하면 IMgest가 사진과 영상을 백업하고 복사본�
 
 [한국어](https://actioncam.dev/ko/) · [English](https://actioncam.dev/) · [日本語](https://actioncam.dev/ja/) · [简体中文](https://actioncam.dev/zh/)
 
-## IMgest 3.2.6 for macOS
+## IMgest 3.2.6 for macOS and Windows
 
 [Download the signed and notarized DMG](https://github.com/yooongZa/imgest-releases/releases/download/v3.2.6-macos/IMgest-universal2.dmg) · [Release notes in four languages](https://github.com/yooongZa/imgest-releases/releases/tag/v3.2.6-macos) · [SHA-256 checksums](https://github.com/yooongZa/imgest-releases/releases/download/v3.2.6-macos/SHA256SUMS.txt)
 
-[Windows 11 x64 · IMgest 3.2.5.0 on Microsoft Store](https://apps.microsoft.com/detail/9NTCD7W0TN4W)
+[Windows 11 x64 · IMgest 3.2.6.0 on Microsoft Store](https://apps.microsoft.com/detail/9NTCD7W0TN4W)
 
 - When photos or videos include GPS data, AI can use the location and scene together to separate events from the same day. Place names in folders and filename tags help you find shots by location.
 - **Use GPS metadata for AI analysis** is selected during first-time setup. Clear it before choosing Done or turn it off later in AI settings. Updates keep your previous choice.

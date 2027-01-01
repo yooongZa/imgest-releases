@@ -6,11 +6,11 @@ SD 카드를 연결하면 IMgest가 사진과 영상을 백업하고 복사본�
 
 [한국어](https://actioncam.dev/ko/) · [English](https://actioncam.dev/) · [日本語](https://actioncam.dev/ja/) · [简体中文](https://actioncam.dev/zh/)
 
-## IMgest 3.2.7 for macOS
+## IMgest 3.2.7 for macOS and Windows
 
 [Download the signed and notarized DMG](https://github.com/yooongZa/imgest-releases/releases/download/v3.2.7-macos/IMgest-universal2.dmg) · [Release notes in four languages](https://github.com/yooongZa/imgest-releases/releases/tag/v3.2.7-macos) · [SHA-256 checksums](https://github.com/yooongZa/imgest-releases/releases/download/v3.2.7-macos/SHA256SUMS.txt)
 
-[Windows 11 x64 · IMgest 3.2.6.0 on Microsoft Store](https://apps.microsoft.com/detail/9NTCD7W0TN4W)
+[Windows 11 x64 · IMgest 3.2.7.0 on Microsoft Store](https://apps.microsoft.com/detail/9NTCD7W0TN4W)
 
 - Overall progress keeps moving as IMgest compares existing copies, even after all new files have been saved. When copying and verification overlap and speeds change, the time remaining can appear as a range.
 - Videos with no recorded data are listed separately from damaged or unreadable files. Choose **Review files** in the results to see what was skipped. Skipped originals stay on the card.
@@ -27,7 +27,7 @@ SD 카드를 연결하면 IMgest가 사진과 영상을 백업하고 복사본�
 
 Backup and verification are free. Free includes 20 AI file analyses per month. A one-time $9.99 Starter purchase adds 20 per month for 12 months, bringing the monthly total to 40. Starter does not renew automatically. [Plans and usage](https://actioncam.dev/pricing)
 
-## Mac용 IMgest 3.2.7 주요 변경 사항
+## Mac과 Windows용 IMgest 3.2.7 주요 변경 사항
 
 - 새 파일을 모두 복사한 뒤에도 기존 사본을 얼마나 대조했는지 전체 진행률에 반영합니다. 복사와 검증이 겹쳐 속도가 달라지면 남은 시간을 범위로 안내합니다.
 - 녹화 데이터가 없는 빈 영상을 손상되거나 읽을 수 없는 파일과 구분합니다. 완료 화면에서 **파일 확인**을 누르면 제외된 파일을 볼 수 있습니다. 제외한 원본은 카드에 남겨 둡니다.

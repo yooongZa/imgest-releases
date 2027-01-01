@@ -6,11 +6,18 @@ SD 카드를 연결하면 IMgest가 사진과 영상을 백업하고 복사본�
 
 [한국어](https://actioncam.dev/ko/) · [English](https://actioncam.dev/) · [日本語](https://actioncam.dev/ja/) · [简体中文](https://actioncam.dev/zh/)
 
-## IMgest 3.2.6 for macOS and Windows
+## IMgest 3.2.7 for macOS
 
-[Download the signed and notarized DMG](https://github.com/yooongZa/imgest-releases/releases/download/v3.2.6-macos/IMgest-universal2.dmg) · [Release notes in four languages](https://github.com/yooongZa/imgest-releases/releases/tag/v3.2.6-macos) · [SHA-256 checksums](https://github.com/yooongZa/imgest-releases/releases/download/v3.2.6-macos/SHA256SUMS.txt)
+[Download the signed and notarized DMG](https://github.com/yooongZa/imgest-releases/releases/download/v3.2.7-macos/IMgest-universal2.dmg) · [Release notes in four languages](https://github.com/yooongZa/imgest-releases/releases/tag/v3.2.7-macos) · [SHA-256 checksums](https://github.com/yooongZa/imgest-releases/releases/download/v3.2.7-macos/SHA256SUMS.txt)
 
 [Windows 11 x64 · IMgest 3.2.6.0 on Microsoft Store](https://apps.microsoft.com/detail/9NTCD7W0TN4W)
+
+- Overall progress keeps moving as IMgest compares existing copies, even after all new files have been saved. When copying and verification overlap and speeds change, the time remaining can appear as a range.
+- Videos with no recorded data are listed separately from damaged or unreadable files. Choose **Review files** in the results to see what was skipped. Skipped originals stay on the card.
+- If an additional backup location is unavailable, IMgest explains how to keep your originals safe and retry the backup.
+- The estimated AI usage before import excludes files with reusable results. If the capture time of a previously analyzed iPhone video needs correcting, IMgest can reanalyze it once without using another credit.
+
+### Location settings
 
 - When photos or videos include GPS data, AI can use the location and scene together to separate events from the same day. Place names in folders and filename tags help you find shots by location.
 - **Use GPS metadata for AI analysis** is selected during first-time setup. Clear it before choosing Done or turn it off later in AI settings. Updates keep your previous choice.
@@ -20,7 +27,14 @@ SD 카드를 연결하면 IMgest가 사진과 영상을 백업하고 복사본�
 
 Backup and verification are free. Free includes 20 AI file analyses per month. A one-time $9.99 Starter purchase adds 20 per month for 12 months, bringing the monthly total to 40. Starter does not renew automatically. [Plans and usage](https://actioncam.dev/pricing)
 
-## IMgest 3.2.6 주요 변경 사항
+## Mac용 IMgest 3.2.7 주요 변경 사항
+
+- 새 파일을 모두 복사한 뒤에도 기존 사본을 얼마나 대조했는지 전체 진행률에 반영합니다. 복사와 검증이 겹쳐 속도가 달라지면 남은 시간을 범위로 안내합니다.
+- 녹화 데이터가 없는 빈 영상을 손상되거나 읽을 수 없는 파일과 구분합니다. 완료 화면에서 **파일 확인**을 누르면 제외된 파일을 볼 수 있습니다. 제외한 원본은 카드에 남겨 둡니다.
+- 추가 백업 위치에 접근할 수 없을 때 원본을 보관하고 백업을 다시 진행하는 방법을 안내합니다.
+- 이전 AI 분석 결과를 재사용할 수 있는 파일은 가져오기 전 예상 차감량에서 뺍니다. 이미 분석한 iPhone 영상의 촬영 시각을 바로잡을 때 해당 영상은 한 번만 다시 분석하고 추가로 차감하지 않습니다.
+
+### 촬영 위치 설정
 
 - 촬영 장소가 기록된 사진과 영상은 AI가 장면과 장소를 함께 분석합니다. 같은 날 찍은 일정도 구분하고, 폴더명이나 파일명 태그에 지명을 넣어 나중에 장소로 찾을 수 있습니다.
 - 처음 설정할 때 **메타데이터 GPS 정보를 분석에 활용하기**가 선택되어 있습니다. ‘완료’를 누르기 전에 해제하거나 나중에 ‘AI 정리 설정’에서 끌 수 있습니다. 업데이트해도 기존 선택은 유지됩니다.

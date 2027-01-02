@@ -6,11 +6,16 @@ SD 카드를 연결하면 IMgest가 사진과 영상을 백업하고 복사본�
 
 [한국어](https://actioncam.dev/ko/) · [English](https://actioncam.dev/) · [日本語](https://actioncam.dev/ja/) · [简体中文](https://actioncam.dev/zh/)
 
-## IMgest 3.2.8 for macOS and 3.2.7 for Windows
+## IMgest 3.2.9 for macOS and 3.2.7 for Windows
 
-[Download the signed and notarized DMG](https://github.com/yooongZa/imgest-releases/releases/download/v3.2.8-macos/IMgest-universal2.dmg) · [Release notes in four languages](https://github.com/yooongZa/imgest-releases/releases/tag/v3.2.8-macos) · [SHA-256 checksums](https://github.com/yooongZa/imgest-releases/releases/download/v3.2.8-macos/SHA256SUMS.txt)
+[Download the signed and notarized DMG](https://github.com/yooongZa/imgest-releases/releases/download/v3.2.9-macos/IMgest-universal2.dmg) · [Release notes in four languages](https://github.com/yooongZa/imgest-releases/releases/tag/v3.2.9-macos) · [SHA-256 checksums](https://github.com/yooongZa/imgest-releases/releases/download/v3.2.9-macos/SHA256SUMS.txt)
 
 [Windows 11 x64 · IMgest 3.2.7.0 on Microsoft Store](https://apps.microsoft.com/detail/9NTCD7W0TN4W)
+
+### Pending folders and library search in 3.2.9 for Mac
+
+- File counts and the pending classification label now follow the app language. In the library, you can search for pending folders by their displayed name or their name on disk.
+- On first launch, folder names and tags default to the app language. Saved preferences and existing folder names stay unchanged.
 
 ### AI balance and purchase restoration in 3.2.8 for Mac
 
@@ -33,6 +38,11 @@ SD 카드를 연결하면 IMgest가 사진과 영상을 백업하고 복사본�
 [Duplicate checks](https://actioncam.dev/guides/skip-duplicates) · [AI organization](https://actioncam.dev/guides/ai-photo-video-organizer)
 
 Backup and verification are free. Free includes 20 AI file analyses per month. A one-time $9.99 Starter purchase adds 20 per month for 12 months, bringing the monthly total to 40. Starter does not renew automatically. [Plans and usage](https://actioncam.dev/pricing)
+
+## Mac용 IMgest 3.2.9의 대기 폴더 표시와 검색
+
+- 가져오기 완료 화면에서 파일 수와 ‘분류 대기’를 앱 언어로 표시합니다. 라이브러리에서는 대기 폴더를 실제 이름과 화면에 보이는 이름으로 모두 찾을 수 있습니다.
+- 처음 실행할 때 폴더 이름과 태그 언어를 앱 언어에 맞춥니다. 이미 저장된 설정과 기존 폴더 이름은 유지합니다.
 
 ## Mac용 IMgest 3.2.8의 AI 잔량 확인과 구매 복원
 
